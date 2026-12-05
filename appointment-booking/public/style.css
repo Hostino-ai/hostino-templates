@@ -1,0 +1,47 @@
+:root { --plum: #7a2e4a; --plum-d: #4d1a2e; --blush: #f7e9ee; --ink: #2a1720; --muted: #7c6570; --line: #ecdbe2; --paper: #fff; --ok: #1f7a55; }
+body { background: var(--blush); color: var(--ink); }
+.layout { max-width: 1080px; margin: 0 auto; padding: 32px 16px 56px; display: grid; gap: 24px; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .layout { grid-template-columns: 340px 1fr; align-items: start; } .intro { position: sticky; top: 24px; } }
+.intro { background: linear-gradient(160deg, var(--plum), var(--plum-d)); color: #fff; border-radius: 24px; padding: 28px; }
+.eyebrow { font-size: 13px; color: #f3c3d4; font-weight: 600; letter-spacing: .06em; }
+.intro h1 { font-size: 30px; font-weight: 800; margin-top: 4px; }
+.tagline { color: #f5dbe5; margin-top: 4px; }
+.info { list-style: none; padding: 0; margin: 18px 0 0; font-size: 14px; display: grid; gap: 4px; color: #fbe9f0; }
+.steps { margin: 22px 0 0; padding: 18px 0 0; border-top: 1px solid rgba(255,255,255,.2); font-size: 14px; display: grid; gap: 6px; padding-right: 18px; }
+.panel { min-width: 0; background: var(--paper); border-radius: 24px; padding: 24px; border: 1px solid var(--line); }
+fieldset { border: 0; padding: 0; margin: 0 0 22px; }
+legend { font-weight: 800; font-size: 17px; margin-bottom: 10px; }
+.services { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+.svc, .day, .time { position: relative; }
+.svc input, .day input, .time input { position: absolute; inset: 0; opacity: 0; margin: 0; }
+.svc span, .day span, .time span { display: flex; flex-direction: column; border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 14px; cursor: pointer; transition: border-color .15s, background .15s; }
+.svc small, .day small { color: var(--muted); font-size: 13px; }
+.svc input:checked + span, .day input:checked + span, .time input:checked + span { border-color: var(--plum); background: #fbf2f5; box-shadow: inset 0 0 0 1px var(--plum); }
+.svc input:focus-visible + span, .day input:focus-visible + span, .time input:focus-visible + span { outline: 3px solid var(--plum); outline-offset: 2px; }
+.days { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; }
+.day { flex: none; }
+.day span { font-weight: 600; font-size: 14px; min-width: 128px; }
+.times { margin-top: 12px; }
+.time-group { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); }
+.time span { align-items: center; padding: 8px; font-weight: 600; }
+.row { display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 600px) { .row { grid-template-columns: 1fr 1fr; } }
+label { display: grid; gap: 4px; font-size: 14px; font-weight: 600; }
+input:not([type=radio]), textarea { border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 12px; font-weight: 400; background: #fffdfd; }
+input:focus, textarea:focus { border-color: var(--plum); outline: none; }
+textarea { margin-top: 0; resize: vertical; }
+fieldset > label { margin-top: 12px; }
+.submit { width: 100%; padding: 14px; border: 0; border-radius: 14px; background: var(--plum); color: #fff; font-weight: 800; font-size: 17px; cursor: pointer; }
+.submit:hover { background: var(--plum-d); }
+.submit:disabled { opacity: .5; cursor: not-allowed; }
+.alert { background: #fdecec; color: #8f1d1d; border: 1px solid #f5c6c6; padding: 10px 14px; border-radius: 12px; margin-bottom: 16px; }
+.empty { color: var(--muted); }
+.done { max-width: 460px; margin: 10vh auto; background: var(--paper); border-radius: 24px; padding: 32px; text-align: center; border: 1px solid var(--line); }
+.check { width: 64px; height: 64px; margin: 0 auto 10px; border-radius: 50%; background: var(--ok); color: #fff; font-size: 34px; display: grid; place-items: center; }
+.done h1 { font-size: 24px; font-weight: 800; }
+.done dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; text-align: right; margin: 20px 0; }
+.done dt { color: var(--muted); }
+.done dd { margin: 0; font-weight: 600; }
+.note { background: var(--blush); border-radius: 12px; padding: 10px 14px; font-size: 14px; }
+.back { display: inline-block; margin-top: 18px; color: var(--plum); font-weight: 600; }
+form.inline { display: inline; }

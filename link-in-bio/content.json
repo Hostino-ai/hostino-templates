@@ -1,0 +1,20 @@
+{
+  "name": "استودیو سفال آبی",
+  "bio": "کلاس سفالگری و ظروف دست‌ساز. سفارش، ثبت‌نام کلاس و ارسال به سراسر ایران.",
+  "initials": "سآ",
+  "avatar": "",
+  "links": [
+    { "title": "ثبت‌نام کلاس سفالگری پاییز", "subtitle": "ظرفیت محدود، شروع از ۱۵ آذر", "url": "https://example.com/class", "highlight": true },
+    { "title": "فروشگاه ظروف دست‌ساز", "subtitle": "ارسال رایگان بالای ۲ میلیون تومان", "url": "https://example.com/shop" },
+    { "title": "سفارش ظروف سازمانی و هدیه", "url": "https://example.com/order" },
+    { "title": "نمونه‌کارها", "url": "https://example.com/gallery" },
+    { "title": "آدرس کارگاه روی نقشه", "url": "https://maps.google.com/?q=Tehran" }
+  ],
+  "socials": {
+    "instagram": "blue.pottery.studio",
+    "telegram": "bluepottery",
+    "whatsapp": "989121234567",
+    "phone": "02112345678",
+    "email": "hello@example.com"
+  }
+}

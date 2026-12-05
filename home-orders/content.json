@@ -1,0 +1,22 @@
+{
+  "name": "آشپزخانهٔ مامان‌پز",
+  "tagline": "غذای خانگی و شیرینی تازه، هر هفته با سفارش قبلی",
+  "about": "هر هفته فقط به اندازهٔ سفارش‌ها می‌پزیم؛ مواد اولیه تازه و بدون نگهدارنده.",
+  "order_cutoff": { "day": "wednesday", "time": "20:00" },
+  "delivery_options": [
+    { "id": "thu-pickup", "label": "پنجشنبه، تحویل حضوری از ساعت ۱۲ تا ۱۸", "fee": 0, "capacity": 25 },
+    { "id": "thu-courier", "label": "پنجشنبه، ارسال با پیک (تهران)", "fee": 90000, "capacity": 15, "needs_address": true },
+    { "id": "fri-courier", "label": "جمعه، ارسال با پیک (تهران)", "fee": 90000, "capacity": 10, "needs_address": true }
+  ],
+  "products": [
+    { "id": "ghormeh", "name": "قورمه‌سبزی", "description": "ظرف یک‌نفره، با برنج ایرانی", "price": 320000, "unit": "پرس" },
+    { "id": "fesenjan", "name": "فسنجان", "description": "گردوی تازه و رب انار ملس", "price": 390000, "unit": "پرس" },
+    { "id": "kashk", "name": "کشک بادمجان", "description": "ظرف ۵۰۰ گرمی", "price": 210000, "unit": "ظرف" },
+    { "id": "kotlet", "name": "کتلت", "description": "۶ عدد، با نان و سبزی", "price": 260000, "unit": "بسته" },
+    { "id": "shole", "name": "شله‌زرد", "description": "زعفران خالص، ظرف ۴۰۰ گرمی", "price": 150000, "unit": "ظرف" },
+    { "id": "nan-berenji", "name": "نان برنجی", "description": "۵۰۰ گرم", "price": 280000, "unit": "جعبه", "available": false }
+  ],
+  "max_per_item": 10,
+  "payment_note": "بعد از ثبت سفارش، مبلغ را به کارت ۶۰۳۷-۹۹۷۵-۰۰۰۰-۰۰۰۰ به نام مریم احمدی واریز کنید و رسید را در واتس‌اپ ۰۹۱۲۱۲۳۴۵۶۷ بفرستید.",
+  "phone": "09121234567"
+}
