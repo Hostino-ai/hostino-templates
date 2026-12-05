@@ -1,5 +1,5 @@
 {
-  "$comment": "Source of truth for the templates in this repository and their pages on hostino.ai/templates. Persian templates have shared: true (they get _shared/ copied in by scripts/sync-shared.mjs).",
+  "$comment": "Source of truth for the templates in this repository. Persian templates have shared: true (they get _shared/ copied in by scripts/sync-shared.mjs).",
   "templates": [
     {
       "id": "cafe-menu", "shared": true, "accent": "#10302a",

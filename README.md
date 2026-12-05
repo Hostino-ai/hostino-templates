@@ -2,7 +2,7 @@
 
 Ready-to-run projects for **Hostino Node.js hosting**: Persian templates for small businesses, and starters for developers.
 
-[Browse the templates on hostino.ai](https://www.hostino.ai/templates) · [Hostino Node.js hosting](https://www.hostino.ai/nodejs-hosting)
+[Hostino Node.js hosting](https://www.hostino.ai/nodejs-hosting) · [Download the templates](https://github.com/Hostino-ai/hostino-templates/releases/latest)
 
 <div dir="rtl">
 
@@ -83,7 +83,7 @@ npm run dev
 
 | Path | Purpose |
 |---|---|
-| `templates.json` | Catalog of every template; the pages on hostino.ai/templates are built from it |
+| `templates.json` | Catalog of every template (names, descriptions, features) |
 | `_shared/` | Server helpers, fonts and base styles shared by the Persian templates |
 | `scripts/sync-shared.mjs` | Copies `_shared` into each Persian template; run it after editing `_shared` |
 | `<template>/screenshots/` | Desktop, mobile and admin screenshots |
