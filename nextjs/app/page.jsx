@@ -1,3 +1,5 @@
+import Link from 'next/link'
+
 export default function Home() {
   return (
     <main style={{ maxWidth: 640, margin: '0 auto', padding: '64px 24px', lineHeight: 1.6 }}>
@@ -7,7 +9,7 @@ export default function Home() {
         Edit <code>app/page.jsx</code>, then ask your AI tool: <em>“Deploy this project to my Hostino Node.js hosting.”</em>
       </p>
       <p>
-        Health check: <a href="/api/health">/api/health</a>
+        Health check: <Link href="/api/health" prefetch={false}>/api/health</Link>
       </p>
     </main>
   )

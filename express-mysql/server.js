@@ -3,6 +3,10 @@
 const express = require('express')
 const mysql = require('mysql2/promise')
 
+// Published on a path (e.g. https://example.com/api/)? The app still receives the full path, so set BASE_PATH=/api
+// (the Hostino deploy action does this for you when you give it an app-uri) and the prefix is removed here.
+const BASE = (process.env.BASE_PATH || '').replace(/\/+$/, '')
+
 if (!process.env.DATABASE_URL) {
   console.error('DATABASE_URL is not set. Ask your AI tool to create a database for this app (create_app_database).')
 }
@@ -19,6 +23,12 @@ async function migrate() {
 
 const app = express()
 app.disable('x-powered-by')
+if (BASE) {
+  app.use((req, res, next) => {
+    if (req.url === BASE || req.url.startsWith(BASE + '/') || req.url.startsWith(BASE + '?')) req.url = req.url.slice(BASE.length) || '/'
+    next()
+  })
+}
 app.use(express.json())
 
 app.get('/health', async (req, res) => {

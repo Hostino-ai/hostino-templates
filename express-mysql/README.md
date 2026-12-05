@@ -18,6 +18,8 @@ npm install
 DATABASE_URL="mysql://user:password@localhost:3306/dbname" npm run dev
 ```
 
+Published on a path such as `https://example.com/api/`? Set `BASE_PATH=/api` so `server.js` removes the prefix.
+
 Without `DATABASE_URL` the app still starts; `/health` then answers `503` with `"database": "not_configured"`.
 
 ## Endpoints

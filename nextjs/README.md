@@ -1,6 +1,6 @@
 # Next.js starter
 
-Next.js 16 (App Router) with a health route at `/api/health`. It needs no custom server: on Hostino Node.js hosting the app is built and started for you.
+Next.js 15 (App Router) with a health route at `/api/health`. It needs no custom server: on Hostino Node.js hosting the app is built and started for you.
 
 ## Run locally
 
@@ -11,11 +11,12 @@ npm run dev        # http://localhost:3000
 
 ## Deploy
 
-Ask your AI tool: **"Deploy this project to my Hostino Node.js hosting with Node 22."**
+Ask your AI tool: **"Deploy this project to my Hostino Node.js hosting."** To deploy on every push, use [Hostino-ai/deploy-action](https://github.com/Hostino-ai/deploy-action).
 
 | Topic | Note |
 |---|---|
-| Node.js version | Next.js 16 needs Node.js 20.9 or newer; deploy with Node 20 or 22 |
+| Node.js version | 18, 20 or 22. The version is chosen on the app's first deploy |
+| On a path | Set `BASE_PATH` (for example `/app`) before the build; `next.config.mjs` uses it as `basePath` |
 | Environment variables | Ask your AI tool to set them; they are stored encrypted |
 | `NEXT_PUBLIC_*` variables | They are built into the app, so deploy again after changing them |
 

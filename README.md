@@ -4,7 +4,7 @@ Starter projects that deploy as they are to **Hostino Node.js hosting**. Deploy 
 
 | Template | What it is | Node.js |
 |---|---|---|
-| [`nextjs`](nextjs) | Next.js 16 (App Router) with a health route | 20.9 or newer (deploy with Node 20 or 22) |
+| [`nextjs`](nextjs) | Next.js 15 (App Router) with a health route | 18, 20 or 22 |
 | [`express`](express) | Express 5 API with a static page | 18, 20 or 22 |
 | [`express-mysql`](express-mysql) | Express 5 and MySQL through `DATABASE_URL` | 18, 20 or 22 |
 
@@ -27,6 +27,16 @@ The previous version keeps serving until the new one is healthy.
 - **`package.json` at the root, with `package-lock.json` committed:** installs are faster, and later deploys skip installing when the lock file has not changed.
 - **Port:** the app listens on `process.env.PORT`.
 - **No secrets in the code:** ask your AI tool to set them as environment variables. `.env` files are never uploaded.
+
+## Publishing on a path
+
+To publish an app on a path such as `https://example.com/api/`, deploy it with an app path (`app_uri`). The app then receives the **full** path (`/api/…`).
+
+The templates read `BASE_PATH` (for example `/api`) and handle the prefix. The [Hostino deploy action](https://github.com/Hostino-ai/deploy-action) sets it for you; with an AI tool, ask it to set `BASE_PATH` too.
+
+## Deploy from GitHub
+
+To deploy on every push, use [Hostino-ai/deploy-action](https://github.com/Hostino-ai/deploy-action).
 
 More in the [AI Deploy documentation](https://docs.hostino.ai/en/ai-mcp/ai-deploy/).
 
